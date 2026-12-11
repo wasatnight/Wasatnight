@@ -1,0 +1,139 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#101014"/>
+      <stop offset="1" stop-color="#1C1725"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#B59AF5" stroke-opacity=".035"/>
+    </pattern>
+    <style>
+      .label {font-family:monospace;font-size:11px;letter-spacing:1.5px;fill:#B59AF5}
+      .tech {font-family:Arial,sans-serif;font-size:13px;fill:#ECECF1}
+      .panel {fill:#19181F;stroke:#35313E;stroke-width:1}
+      .chip {fill:#24212D;stroke:#393344;stroke-width:1}
+      .symbol {fill:none;stroke:#B59AF5;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="408" rx="16" fill="url(#bg)" stroke="#393047"/>
+  <rect x="2" y="2" width="896" height="406" rx="15" fill="url(#grid)"/>
+
+  <text x="28" y="32" class="label">MY TOOLKIT</text>
+  <text x="28" y="65" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#ECECF1">Technology &amp; tools.</text>
+
+  <circle cx="850" cy="31" r="4" fill="#86C8A5">
+    <animate attributeName="opacity" values="1;.3;1" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <text x="838" y="35" text-anchor="end" font-family="monospace" font-size="10" fill="#86C8A5">ENV READY</text>
+
+  <!-- Backend -->
+  <g transform="translate(28 85)">
+    <rect width="414" height="87" rx="9" class="panel"/>
+    <g transform="translate(15 13)" class="symbol">
+      <rect width="15" height="6" rx="1"/>
+      <rect y="9" width="15" height="6" rx="1"/>
+      <path d="M3 3H4 M3 12H4"/>
+    </g>
+    <text x="40" y="25" class="label">BACKEND</text>
+
+    <rect x="15" y="42" width="70" height="29" rx="5" class="chip"/>
+    <rect x="92" y="42" width="72" height="29" rx="5" class="chip"/>
+    <rect x="171" y="42" width="101" height="29" rx="5" class="chip"/>
+    <rect x="279" y="42" width="120" height="29" rx="5" class="chip"/>
+
+    <text x="50" y="61" text-anchor="middle" class="tech">Python</text>
+    <text x="128" y="61" text-anchor="middle" class="tech">FastAPI</text>
+    <text x="221" y="61" text-anchor="middle" class="tech">PostgreSQL</text>
+    <text x="339" y="61" text-anchor="middle" class="tech">SQLAlchemy</text>
+  </g>
+
+  <!-- Frontend -->
+  <g transform="translate(458 85)">
+    <rect width="414" height="87" rx="9" class="panel"/>
+    <g transform="translate(15 14)" class="symbol">
+      <path d="M5 0L0 6L5 12 M12 0L17 6L12 12 M10 0L7 12"/>
+    </g>
+    <text x="40" y="25" class="label">FRONTEND</text>
+
+    <rect x="15" y="42" width="66" height="29" rx="5" class="chip"/>
+    <rect x="88" y="42" width="96" height="29" rx="5" class="chip"/>
+    <rect x="191" y="42" width="99" height="29" rx="5" class="chip"/>
+    <rect x="297" y="42" width="102" height="29" rx="5" class="chip"/>
+
+    <text x="48" y="61" text-anchor="middle" class="tech">React</text>
+    <text x="136" y="61" text-anchor="middle" class="tech">TypeScript</text>
+    <text x="240" y="61" text-anchor="middle" class="tech">JavaScript</text>
+    <text x="348" y="61" text-anchor="middle" class="tech">HTML / CSS</text>
+  </g>
+
+  <!-- Applied AI -->
+  <g transform="translate(28 184)">
+    <rect width="414" height="87" rx="9" class="panel"/>
+    <g transform="translate(15 12)" class="symbol">
+      <rect x="2" y="2" width="13" height="13" rx="2"/>
+      <rect x="6" y="6" width="5" height="5"/>
+      <path d="M5 0V2 M11 0V2 M5 15V17 M11 15V17 M0 5H2 M0 11H2 M15 5H17 M15 11H17"/>
+    </g>
+    <text x="40" y="25" class="label">APPLIED AI</text>
+
+    <rect x="15" y="42" width="76" height="29" rx="5" class="chip"/>
+    <rect x="98" y="42" width="73" height="29" rx="5" class="chip"/>
+    <rect x="178" y="42" width="65" height="29" rx="5" class="chip"/>
+    <rect x="250" y="42" width="149" height="29" rx="5" class="chip"/>
+
+    <text x="53" y="61" text-anchor="middle" class="tech">Whisper</text>
+    <text x="134" y="61" text-anchor="middle" class="tech">Ollama</text>
+    <text x="210" y="61" text-anchor="middle" class="tech">ONNX</text>
+    <text x="324" y="61" text-anchor="middle" class="tech">Transformers.js</text>
+  </g>
+
+  <!-- Desktop -->
+  <g transform="translate(458 184)">
+    <rect width="414" height="87" rx="9" class="panel"/>
+    <g transform="translate(15 12)" class="symbol">
+      <rect width="17" height="12" rx="2"/>
+      <path d="M8 12V17 M3 17H13"/>
+    </g>
+    <text x="40" y="25" class="label">DESKTOP</text>
+
+    <rect x="15" y="42" width="65" height="29" rx="5" class="chip"/>
+    <rect x="87" y="42" width="70" height="29" rx="5" class="chip"/>
+    <rect x="164" y="42" width="111" height="29" rx="5" class="chip"/>
+    <rect x="282" y="42" width="117" height="29" rx="5" class="chip"/>
+
+    <text x="47" y="61" text-anchor="middle" class="tech">C#</text>
+    <text x="122" y="61" text-anchor="middle" class="tech">.NET</text>
+    <text x="219" y="61" text-anchor="middle" class="tech">PySide6</text>
+    <text x="340" y="61" text-anchor="middle" class="tech">SQLite</text>
+  </g>
+
+  <!-- Development -->
+  <g transform="translate(28 283)">
+    <rect width="844" height="87" rx="9" class="panel"/>
+    <g transform="translate(15 12)" class="symbol">
+      <circle cx="3" cy="3" r="2.5"/>
+      <circle cx="3" cy="15" r="2.5"/>
+      <circle cx="15" cy="3" r="2.5"/>
+      <path d="M3 6V12 M15 6V8Q15 11 3 11"/>
+    </g>
+    <text x="40" y="25" class="label">DEVELOPMENT</text>
+
+    <rect x="15" y="42" width="90" height="29" rx="5" class="chip"/>
+    <rect x="113" y="42" width="150" height="29" rx="5" class="chip"/>
+    <rect x="271" y="42" width="100" height="29" rx="5" class="chip"/>
+    <rect x="379" y="42" width="120" height="29" rx="5" class="chip"/>
+    <rect x="507" y="42" width="145" height="29" rx="5" class="chip"/>
+    <rect x="660" y="42" width="169" height="29" rx="5" class="chip"/>
+
+    <text x="60" y="61" text-anchor="middle" class="tech">Git</text>
+    <text x="188" y="61" text-anchor="middle" class="tech">GitHub Actions</text>
+    <text x="321" y="61" text-anchor="middle" class="tech">pytest</text>
+    <text x="439" y="61" text-anchor="middle" class="tech">REST APIs</text>
+    <text x="579" y="61" text-anchor="middle" class="tech">Automation</text>
+    <text x="744" y="61" text-anchor="middle" class="tech">Product Design</text>
+  </g>
+
+  <text x="450" y="393" text-anchor="middle" font-family="monospace" font-size="10" letter-spacing="2" fill="#91869F">ALWAYS LEARNING. ALWAYS BUILDING.</text>
+</svg>
