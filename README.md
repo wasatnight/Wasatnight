@@ -1,73 +1,213 @@
-<div align="center">
-  <a href="https://github.com/wasatnight">
-    <img src="./assets/terminal.svg" alt="Terminal profile card for Ivan Solano Diaz" width="100%">
-  </a>
-</div>
-
-<br>
-
-```text
-ivan@pachuca:~$ ./about --short
-```
-
-I turn real needs into functional digital solutions, combining software, design, and technology. I build applications and websites that help people work through everyday problems, with clear interfaces and practical outcomes.
-
-Transformo necesidades reales en soluciones digitales funcionales, combinando software, diseño y tecnología. Desarrollo aplicaciones y páginas web pensadas para ayudar a las personas.
-
-- Based in **Pachuca, Mexico** · available for remote opportunities
-- Working with **Python, FastAPI, PostgreSQL, React, TypeScript, JavaScript, HTML/CSS, and local AI integrations**
-- Interested in backend, full-stack, automation, and product-focused software roles
-
-```text
-ivan@pachuca:~$ ls ./selected-work
-```
-
-| Project | What it does | Stack | Status |
-| :-- | :-- | :-- | :-- |
-| **[FotoLista](https://github.com/wasatnight/FotoLista)** | Windows desktop app for batch image compression, resizing, and format conversion, with before/after previews and safe exports that preserve originals. | `Python` `PySide6` `Pillow` `pillow-heif` | Public source · v1.0.2 |
-| **[Ordena](https://github.com/wasatnight/Ordena)** | Offline Windows app for organizing files into categories, with move previews, customizable rules, and persistent undo. | `Python` `PySide6` `SQLite` | Public source · v1.1.1 |
-| **[PDF de Bolsillo](https://github.com/wasatnight/PDF-de-Bolsillo)** | Local Windows app to merge, split, extract, reorder, and rotate PDF pages, and convert images to PDF. Spanish and English interface. | `C#` `.NET` `WPF` `PDFsharp` | Public source · v0.2.1 |
-| **[VoxTexto](https://github.com/wasatnight/voxtexto)** | Local audio transcription with editable timestamped segments and TXT, DOCX, and PDF exports. | `React` `TypeScript` `Transformers.js` `Whisper` | Public source · v0.3.0 |
-| **[SupportFlow AI](https://github.com/wasatnight/supportflow-ai)** | Desktop customer-support system with a REST API, PostgreSQL persistence, and local AI suggestions with human review. | `Python` `FastAPI` `PySide6` `PostgreSQL` `Ollama` | Public |
-| **[CiberPráctico](https://ciberpractico.com)** | Practical cybersecurity education for freelancers and small businesses, including an interactive learning experience. | `HTML` `CSS` `JavaScript` `Node.js` | Live |
-| **[Grupo SI](https://gruposichih.com.mx)** | Responsive real-estate platform with property discovery, filters, listing pages, and direct contact paths. | `JavaScript` `TypeScript` `Supabase` | Live |
-| **[Radiestesia Molecular Integral](https://radiestesiamolecularintegral.com.mx)** | Content-rich responsive website for an independent therapeutic practice, with clear navigation and direct appointment contact. | `HTML5` `CSS3` `JavaScript` `Supabase` | Live |
-| **[TrackBet](https://github.com/wasatnight/trackbet-desktop)** | Desktop tracker for bankroll, ROI, straight bets, and parlays. | `React` `FastAPI` `SQLite` | Work in progress |
-| **[Portfolio](https://github.com/wasatnight/wasatnight.github.io)** | Responsive bilingual developer portfolio with selected projects, experience, credentials, and a print-ready résumé. | `HTML` `CSS` `JavaScript` | Public source |
-
-```text
-ivan@pachuca:~$ cat ./toolbox
-```
-
-```text
-BACKEND      Python · FastAPI · PostgreSQL · SQLAlchemy · REST APIs
-FRONTEND     React · TypeScript · JavaScript · HTML5 · CSS3
-AI           Whisper · Transformers.js · Ollama · local inference
-PRACTICE     Git · GitHub Actions · pytest · product-minded design
-```
-
-```text
-ivan@pachuca:~$ ./contributions --year=current
-```
 
 <div align="center">
-  <img src="./assets/contributions.svg" alt="Ivan Solano Diaz's GitHub contribution activity" width="100%">
+  <img src="./assets/after-hours.svg" width="100%" alt="Wasatnight — After Hours Development"/>
 </div>
 
-<sub>The activity graphic is generated inside this repository from GitHub's public contribution data and refreshed automatically—no third-party stats service.</sub>
-
-```text
-ivan@pachuca:~$ ./connect
-```
-
-[GitHub](https://github.com/wasatnight) · [Portfolio](https://github.com/wasatnight/wasatnight.github.io) · [FotoLista](https://github.com/wasatnight/FotoLista) · [VoxTexto](https://github.com/wasatnight/voxtexto) · [SupportFlow AI](https://github.com/wasatnight/supportflow-ai) · [CiberPráctico](https://ciberpractico.com) · [Grupo SI](https://gruposichih.com.mx) · [Radiestesia Molecular Integral](https://radiestesiamolecularintegral.com.mx)
-
-<!--
-Portfolio and LinkedIn are intentionally omitted until their public URLs are verified.
-Add them to the connect line above once available.
--->
+<br/>
 
 <div align="center">
-  <sub>Software Developer &amp; Digital Designer · building useful things with code and visual intent.</sub>
+  <a href="https://wasatnight.github.io/">Portfolio</a>
+  &nbsp; · &nbsp;
+  <a href="https://voxtexto.com/">VoxTexto</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:ivsdd12@gmail.com">Contact</a>
 </div>
 
+<br/>
+
+## About me
+
+`$ whoami`
+
+I'm Ivan Solano, a software developer and digital designer based in Pachuca, Mexico.
+
+I build practical software, thoughtful interfaces and privacy-first digital products. My interests include backend development, desktop applications, automation and local AI integration.
+
+Currently studying Systems Engineering and open to remote opportunities.
+
+<details>
+<summary>Sobre mí — Español</summary>
+
+<br/>
+
+Soy desarrollador de software y diseñador digital. Construyo aplicaciones, herramientas y experiencias digitales enfocadas en resolver necesidades reales, combinando programación, diseño y tecnología.
+
+Actualmente estudio Ingeniería en Sistemas y estoy abierto a oportunidades de trabajo remoto.
+
+</details>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/night-workspace.svg" width="100%" alt="The Night Shift — Animated developer workspace"/>
+</div>
+
+<br/>
+
+## Selected work
+
+*Things I've built.*
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/streamvox.png" width="100%" alt="StreamVox live studio"/>
+      <h3>StreamVox</h3>
+      <p>Multiplatform text-to-speech studio for Twitch, Kick and TikTok LIVE, with local voices, chat moderation and OBS integration.</p>
+      <code>Python</code>
+      <code>Local AI</code>
+      <code>OBS</code>
+      <br/><br/>
+      <sub>● Private beta · In development</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://voxtexto.com/">
+        <img src="./assets/voxtexto.png" width="100%" alt="VoxTexto transcription platform"/>
+      </a>
+      <h3>VoxTexto</h3>
+      <p>Privacy-first audio transcription with local processing, editable transcripts and document exports.</p>
+      <code>React</code>
+      <code>TypeScript</code>
+      <code>Whisper</code>
+      <br/><br/>
+      <a href="https://voxtexto.com/">Live application</a> ·
+      <a href="https://github.com/wasatnight/voxtexto">Source code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wasatnight/supportflow-ai">
+        <img src="./assets/supportflow.png" width="100%" alt="SupportFlow AI dashboard"/>
+      </a>
+      <h3>SupportFlow AI</h3>
+      <p>Customer support management with REST APIs, database persistence and local AI-assisted responses.</p>
+      <code>Python</code>
+      <code>FastAPI</code>
+      <code>PostgreSQL</code>
+      <br/><br/>
+      <a href="https://github.com/wasatnight/supportflow-ai">View repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/api-sentinel.gif" width="100%" alt="API Sentinel demonstration"/>
+      <h3>API Sentinel</h3>
+      <p>A developer-focused project for working with APIs.</p>
+      <code>API</code>
+      <code>Developer tools</code>
+      <br/><br/>
+      <sub>● Project showcase</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wasatnight/Ordena">
+        <img src="./assets/ordena.gif" width="100%" alt="Ordena application demonstration"/>
+      </a>
+      <h3>Ordena</h3>
+      <p>Offline file organization with customizable categories, safe move previews and persistent undo.</p>
+      <code>Python</code>
+      <code>PySide6</code>
+      <code>SQLite</code>
+      <br/><br/>
+      <a href="https://github.com/wasatnight/Ordena">View repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wasatnight/PDF-de-Bolsillo">
+        <img src="./assets/pdf-de-bolsillo.gif" width="100%" alt="PDF de Bolsillo demonstration"/>
+      </a>
+      <h3>PDF de Bolsillo</h3>
+      <p>A local document workspace to merge, split, extract, rotate and reorganize PDF files.</p>
+      <code>C#</code>
+      <code>.NET</code>
+      <code>WPF</code>
+      <br/><br/>
+      <a href="https://github.com/wasatnight/PDF-de-Bolsillo">View repository</a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>Explore more projects</summary>
+
+<br/>
+
+| Project | Description |
+| :--- | :--- |
+| [FotoLista](https://github.com/wasatnight/FotoLista) | Batch image compression, resizing and format conversion. |
+| [CiberPráctico](https://ciberpractico.com) | Interactive cybersecurity education. |
+| [Grupo SI](https://gruposichih.com.mx) | Responsive real-estate platform. |
+| [Radiestesia Molecular Integral](https://radiestesiamolecularintegral.com.mx) | Responsive professional website. |
+| [TrackBet](https://github.com/wasatnight/trackbet-desktop) | Desktop bankroll and ROI tracker. |
+| [Developer Portfolio](https://wasatnight.github.io/) | Bilingual portfolio, experience and selected work. |
+| [Software Solutions](https://wasatnight.github.io/software-solutions/) | Digital solutions for independent businesses. |
+
+</details>
+
+<details>
+<summary>More application previews</summary>
+
+<br/>
+
+<h3>StreamVox — Studio dashboard</h3>
+<img src="./assets/streamvox-dashboard.png" width="100%" alt="StreamVox dashboard"/>
+
+<h3>VoxTexto — Transcription workspace</h3>
+<img src="./assets/voxtexto-editor.png" width="100%" alt="VoxTexto editor"/>
+
+</details>
+
+<br/>
+
+## My toolkit
+
+<div align="center">
+  <img src="./assets/toolkit.svg" width="100%" alt="Technology and development tools"/>
+</div>
+
+<br/>
+
+## Activity after hours
+
+*Every contribution is another pixel in the journey.*
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wasatnight/Wasatnight/pacman-output/pacman-contribution-graph-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wasatnight/Wasatnight/pacman-output/pacman-contribution-graph.svg"/>
+    <img src="https://raw.githubusercontent.com/wasatnight/Wasatnight/pacman-output/pacman-contribution-graph-dark.svg" width="100%" alt="Animated Pac-Man contribution graph"/>
+  </picture>
+</div>
+
+<details>
+<summary>Contribution analytics</summary>
+
+<br/>
+
+<img src="./assets/contributions.svg" width="100%" alt="GitHub contribution analytics"/>
+
+<sub>Automatically generated from public GitHub contribution data.</sub>
+
+</details>
+
+<br/>
+
+## Let's connect
+
+<div align="center">
+
+**Open to remote opportunities and meaningful collaborations.**
+
+[Portfolio](https://wasatnight.github.io/)
+&nbsp; · &nbsp;
+[GitHub](https://github.com/wasatnight)
+&nbsp; · &nbsp;
+[Email](mailto:ivsdd12@gmail.com)
+
+<br/>
+
+<sub>DESIGNED AFTER HOURS · BUILT WITH PURPOSE</sub>
+
+<br/>
+
+<code>system.status = "always building";</code>
+
+</div>
