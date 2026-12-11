@@ -1,0 +1,135 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="370" viewBox="0 0 450 185" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#21152F"/>
+      <stop offset="1" stop-color="#30203F"/>
+    </linearGradient>
+    <pattern id="rain" width="17" height="24" patternUnits="userSpaceOnUse">
+      <path d="M12 2L8 10 M4 16L1 22" stroke="#A78BFA" stroke-opacity=".25"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 24" dur=".8s" repeatCount="indefinite"/>
+    </pattern>
+  </defs>
+
+  <!-- Room -->
+  <rect width="450" height="185" fill="url(#wall)"/>
+  <rect y="155" width="450" height="30" fill="#15111F"/>
+  <path d="M0 155H450 M0 170H450 M40 155L20 185 M120 155L110 185 M210 155V185 M300 155L310 185 M390 155L420 185" stroke="#453052" fill="none"/>
+
+  <!-- Night window -->
+  <rect x="18" y="15" width="112" height="96" fill="#100F20" stroke="#8B70A7" stroke-width="4"/>
+  <path d="M62 25H76V30H81V42H76V48H62V43H57V30H62Z" fill="#D8C7ED"/>
+  <rect x="70" y="22" width="15" height="18" fill="#100F20"/>
+
+  <!-- Stars -->
+  <g fill="#D8C7ED">
+    <rect x="30" y="29" width="2" height="2">
+      <animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="105" y="30" width="2" height="2"/>
+    <rect x="42" y="48" width="2" height="2"/>
+    <rect x="92" y="54" width="2" height="2">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- City skyline -->
+  <g fill="#352A48">
+    <path d="M20 109V75H36V58H51V109Z"/>
+    <path d="M55 109V84H67V70H82V109Z"/>
+    <path d="M88 109V79H102V63H117V84H128V109Z"/>
+  </g>
+  <g fill="#B59AF5">
+    <path d="M40 65H44V69H40Z M40 78H44V82H40Z M61 90H65V94H61Z M107 72H111V76H107Z M107 88H111V92H107Z"/>
+  </g>
+  <rect x="20" y="17" width="108" height="92" fill="url(#rain)"/>
+  <path d="M74 15V111 M18 63H130" stroke="#8B70A7" stroke-width="3"/>
+  <rect x="12" y="111" width="124" height="5" fill="#67517D"/>
+
+  <!-- Technology posters -->
+  <g fill="#16121F" stroke="#76588F" stroke-width="2">
+    <rect x="153" y="15" width="44" height="30"/>
+    <rect x="205" y="15" width="44" height="30"/>
+    <rect x="257" y="15" width="44" height="30"/>
+  </g>
+  <g fill="#D0B9ED" font-family="monospace" font-size="9" text-anchor="middle">
+    <text x="175" y="33">PYTHON</text>
+    <text x="227" y="33">API</text>
+    <text x="279" y="33">AI</text>
+  </g>
+
+  <!-- Desk -->
+  <rect x="140" y="117" width="228" height="6" fill="#AD90CB"/>
+  <rect x="147" y="123" width="5" height="32" fill="#74598B"/>
+  <rect x="356" y="123" width="5" height="32" fill="#74598B"/>
+
+  <!-- Main monitor -->
+  <rect x="153" y="61" width="88" height="48" fill="#A58BBF"/>
+  <rect x="157" y="65" width="80" height="40" fill="#11121D"/>
+  <g stroke="#B59AF5" stroke-width="2">
+    <path d="M164 72H181 M169 78H205 M169 84H194 M164 90H181 M169 96H216"/>
+  </g>
+  <g stroke="#86C8A5" stroke-width="2">
+    <path d="M188 72H225 M200 84H229 M187 90H218"/>
+  </g>
+  <rect x="219" y="94" width="3" height="4" fill="#ECECF1">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="193" y="109" width="8" height="8" fill="#8A70A3"/>
+
+  <!-- Secondary monitor -->
+  <rect x="250" y="67" width="73" height="42" fill="#8A70A3"/>
+  <rect x="254" y="71" width="65" height="34" fill="#11121D"/>
+  <path d="M259 96L270 83L279 89L289 77L300 86L314 75" fill="none" stroke="#B59AF5" stroke-width="2"/>
+  <rect x="282" y="109" width="8" height="8" fill="#8A70A3"/>
+
+  <!-- PC tower -->
+  <rect x="333" y="79" width="23" height="38" fill="#392C4A" stroke="#856AA2" stroke-width="2"/>
+  <rect x="338" y="85" width="13" height="3" fill="#B59AF5"/>
+  <circle cx="344" cy="97" r="4" fill="#604481" stroke="#B59AF5"/>
+  <rect x="342" y="108" width="4" height="3" fill="#86C8A5">
+    <animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Keyboard and coffee -->
+  <rect x="174" y="113" width="37" height="3" fill="#C4B5FD"/>
+  <rect x="307" y="108" width="8" height="9" fill="#D0B9ED"/>
+  <path d="M315 110H319V114H315" stroke="#D0B9ED" fill="none"/>
+  <path d="M309 105V101 M313 104V99" stroke="#D0B9ED" opacity=".4">
+    <animate attributeName="opacity" values=".1;.7;.1" dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Developer -->
+  <path d="M210 102V95H217V91H233V95H240V113H233V119H216V113H210Z" fill="#C0A5BE"/>
+  <path d="M210 102V92H217V87H234V92H241V103H233V97H218V105Z" fill="#44334F"/>
+  <path d="M209 119H240V125H247V143H205V125H209Z" fill="#786091"/>
+  <path d="M210 126H239V149H210Z" fill="#3C2D50"/>
+
+  <!-- Chair -->
+  <rect x="202" y="135" width="45" height="19" rx="3" fill="#58416E" stroke="#9678B3" stroke-width="2"/>
+  <rect x="222" y="154" width="5" height="14" fill="#9478B0"/>
+  <rect x="209" y="168" width="31" height="3" fill="#9478B0"/>
+
+  <!-- Plant -->
+  <rect x="25" y="135" width="24" height="20" fill="#795C8C"/>
+  <path d="M36 135V119H28V109H19V126H28V135 M38 129H49V114H57V108H63V125H53V135H38" fill="#86A88D"/>
+
+  <!-- Bookshelf -->
+  <rect x="383" y="15" width="49" height="140" fill="#382748" stroke="#76588F" stroke-width="2"/>
+  <path d="M383 49H432 M383 83H432 M383 117H432" stroke="#76588F" stroke-width="3"/>
+  <g fill="#A48BBF">
+    <rect x="389" y="25" width="5" height="22"/>
+    <rect x="397" y="21" width="6" height="26"/>
+    <rect x="407" y="29" width="5" height="18"/>
+    <rect x="416" y="23" width="7" height="24"/>
+    <rect x="391" y="58" width="7" height="23"/>
+    <rect x="402" y="63" width="5" height="18"/>
+  </g>
+  <rect x="391" y="91" width="29" height="20" fill="#171321" stroke="#A58ABF" stroke-width="2"/>
+  <text x="405" y="103" text-anchor="middle" fill="#86C8A5" font-family="monospace" font-size="7">&lt;/&gt;</text>
+
+  <!-- Footer -->
+  <rect y="175" width="450" height="10" fill="#100D17"/>
+  <text x="9" y="182" fill="#B59AF5" font-family="monospace" font-size="5">THE NIGHT SHIFT / PACHUCA, MX</text>
+  <text x="439" y="182" text-anchor="end" fill="#86C8A5" font-family="monospace" font-size="5">SYSTEM ONLINE</text>
+</svg>
