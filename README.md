@@ -100,7 +100,7 @@ Actualmente estudio Ingeniería en Sistemas y estoy abierto a oportunidades de t
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/wasatnight/Ordena">
-        <img src="./assets/ordena.gif" width="100%" alt="Ordena application demonstration"/>
+        <img src="./assets/ordena-v1.3.0.gif" width="100%" alt="Ordena 1.3.0 interface previews: dark and light themes, English and Spanish"/>
       </a>
       <h3>Ordena</h3>
       <p>Offline file organization with customizable categories, safe move previews and persistent undo.</p>
