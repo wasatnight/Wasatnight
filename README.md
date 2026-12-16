@@ -112,7 +112,7 @@ Actualmente estudio Ingeniería en Sistemas y estoy abierto a oportunidades de t
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/wasatnight/PDF-de-Bolsillo">
-        <img src="./assets/pdf-de-bolsillo.gif" width="100%" alt="PDF de Bolsillo demonstration"/>
+        <img src="./assets/pdf-de-bolsillo-v0.3.0.gif" width="100%" alt="PDF de Bolsillo 0.3.0: Violeta Líquida, dark/light themes, English and Spanish"/>
       </a>
       <h3>PDF de Bolsillo</h3>
       <p>A local document workspace to merge, split, extract, rotate and reorganize PDF files.</p>
@@ -120,7 +120,7 @@ Actualmente estudio Ingeniería en Sistemas y estoy abierto a oportunidades de t
       <code>.NET</code>
       <code>WPF</code>
       <br/><br/>
-      <a href="https://github.com/wasatnight/PDF-de-Bolsillo">View repository</a>
+      <a href="https://wasatnight.github.io/PDF-de-Bolsillo/">Project website</a> · <a href="https://github.com/wasatnight/PDF-de-Bolsillo">View repository</a>
     </td>
   </tr>
 </table>
