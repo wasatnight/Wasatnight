@@ -88,7 +88,7 @@ Actualmente estudio Ingeniería en Sistemas y estoy abierto a oportunidades de t
       <a href="https://github.com/wasatnight/supportflow-ai">View repository</a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/api-sentinel.gif" width="100%" alt="API Sentinel demonstration"/>
+      <img src="./assets/api-sentinel-streamvox.gif" width="100%" alt="API Sentinel in the StreamVox visual style: dark and light dashboards and reports, with fictional sample data"/>
       <h3>API Sentinel</h3>
       <p>A developer-focused project for working with APIs.</p>
       <code>API</code>
